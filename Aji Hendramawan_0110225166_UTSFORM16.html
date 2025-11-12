@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRAKTIKUM UTS FORM16</title>
+    <link rel="stylesheet" href="css/UTS.css">
+</head>
+<body>
+    <form>
+  <div class="form-group row">
+    <label for="text" class="col-2 col-form-label">Nama Peminjam:</label> 
+    <div class="col-10">
+      <div class="input-group">
+        <div class="input-group-prepend">
+          <div class="input-group-text">
+            <i class="fa fa-address-card"></i>
+          </div>
+        </div> 
+        <input id="text" name="text" placeholder="Masukkan Nama Anda" type="text" required="required" class="form-control">
+      </div>
+    </div>
+  </div>
+  <div class="form-group row">
+    <label for="select" class="col-2 col-form-label">Nama Ruangan:</label> 
+    <div class="col-10">
+      <select id="select" name="select" required="required" class="custom-select">
+        <option value="Aula Cendrawasih">Aula Cendrawasih</option>
+      </select>
+    </div>
+  </div>
+  <div class="form-group row">
+    <label for="textarea" class="col-2 col-form-label">Deskripsi Kegiatan:</label> 
+    <div class="col-10">
+      <textarea id="textarea" name="textarea" cols="40" rows="5" required="required" class="form-control"></textarea>
+    </div>
+  </div>
+  <div class="form-group row">
+    <label class="col-2">Fasilitas Tambahan:</label> 
+    <div class="col-10">
+      <div class="custom-control custom-checkbox custom-control-inline">
+        <input name="checkbox" id="checkbox_0" type="checkbox" class="custom-control-input" value="Sound System"> 
+        <label for="checkbox_0" class="custom-control-label">Sound System</label>
+      </div>
+      <div class="custom-control custom-checkbox custom-control-inline">
+        <input name="checkbox" id="checkbox_1" type="checkbox" class="custom-control-input" value="Wifi"> 
+        <label for="checkbox_1" class="custom-control-label">Wifi</label>
+      </div>
+      <div class="custom-control custom-checkbox custom-control-inline">
+        <input name="checkbox" id="checkbox_2" type="checkbox" class="custom-control-input" value="Layar Besar"> 
+        <label for="checkbox_2" class="custom-control-label">Layar Besar</label>
+      </div>
+      <div class="custom-control custom-checkbox custom-control-inline">
+        <input name="checkbox" id="checkbox_3" type="checkbox" class="custom-control-input" value="Catering"> 
+        <label for="checkbox_3" class="custom-control-label">Catering</label>
+      </div>
+    </div>
+  </div>
+  <!-- Input Tanggal Lahir -->
+                <div class="form-group">
+                    <label for="birth">Tanggal Lahir:</label>
+                    <input type="date" id="birth" name="birth">
+                </div>
+  <div class="form-group row">
+    <label for="text1" class="col-2 col-form-label">Kontak Person:</label> 
+    <div class="col-10">
+      <input id="text1" name="text1" type="text" required="required" class="form-control">
+    </div>
+  </div>
+  <div class="form-group row">
+    <label for="text2" class="col-2 col-form-label">Telepon/HP:</label> 
+    <div class="col-10">
+      <input id="text2" name="text2" type="text" required="required" class="form-control">
+    </div>
+  </div>
+  <div class="form-group row">
+    <label for="text3" class="col-2 col-form-label">Email:</label> 
+    <div class="col-10">
+      <input id="text3" name="text3" type="text" required="required" class="form-control">
+    </div>
+  </div> 
+  <div class="form-group row">
+    <div class="offset-2 col-10">
+      <button name="submit" type="submit" class="btn btn-primary">Submit</button>
+      <button name="reset" type="submit" class="btn btn-primary">Reset</button>
+    </div>
+  </div>
+</form>
+</body>
+</html>
